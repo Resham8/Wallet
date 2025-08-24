@@ -7,6 +7,7 @@ function cn(...classes: Array<string | undefined | false>) {
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "light" | "dark";
   size?: "sm" | "md" | "lg";
+  OnClick?:() => void;
 }
 
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
