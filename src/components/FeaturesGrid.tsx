@@ -41,7 +41,7 @@ const FeaturesGrid = () => {
             </div>
           </div>
 
-          <div className="bg-gray-100 rounded-3xl p-8 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group relative overflow-hidden">
+          <div className="bg-gray-100 rounded-3xl p-8 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group relative overflow-hidden h-64">
             <div className="flex items-center justify-end mb-6">
               <div className="bg-blue-50 p-4 rounded-xl absolute inset-0">
                 <img src="./chain-icon.png" alt="" />
@@ -60,7 +60,7 @@ const FeaturesGrid = () => {
             </div>
           </div>
 
-          <div className="bg-gray-100 rounded-3xl p-8 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group relative overflow-hidden">
+          <div className="bg-gray-100 rounded-3xl p-8 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group relative overflow-hidden h-64">
             <div className="bg-blue-50 p-4 rounded-xl absolute inset-0">
               <img
                 src="./webpage-icon.png"
@@ -81,7 +81,7 @@ const FeaturesGrid = () => {
             </div>
           </div>
 
-          <div className="bg-gray-100 rounded-3xl p-8 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group relative overflow-hidden">
+          <div className="bg-gray-100 rounded-3xl p-8 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group relative overflow-hidden h-64">
             <div className="p-4 rounded-xl absolute inset-0">
               <img
                 src="./shield-icon.png"
