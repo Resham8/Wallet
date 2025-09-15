@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { GenerateEthKeyPair, GenerateSolanaKeyPair } from "../utils/KeyPairs";
+import { GenerateEthKeyPair } from "../utils/KeyPairs";
 import { Button } from "./Button";
 import WalletCard from "./WalletCard";
 

@@ -1,20 +1,28 @@
 import { useState } from "react";
 import { Eye, EyeOff, Copy } from "lucide-react";
 
-export default function WalletCard({ walletNumber,cryptoSymbol, publicKey, privateKey }) {
+interface WalletCardProps {
+  walletNumber: number;
+  cryptoSymbol: string;
+  publicKey: string;
+  privateKey: string;
+}
+
+
+export default function WalletCard({ walletNumber,cryptoSymbol, publicKey, privateKey }:WalletCardProps) {
   const [showPrivateKey, setShowPrivateKey] = useState(false);
   const [copiedKey, setCopiedKey] = useState("");
 
 //   const cryptoSymbol = "SOL";
   const balance = "12.345";
 
-  const copyToClipboard = (text, keyType) => {
+  const copyToClipboard = (text:string, keyType: string) => {
     navigator.clipboard.writeText(text);
     setCopiedKey(keyType);
     setTimeout(() => setCopiedKey(""), 2000);
   };
 
-  const truncateKey = (key) => {
+  const truncateKey = (key:string) => {
     return `${key.slice(0, 30)}...${key.slice(-6)}`;
   };
 
