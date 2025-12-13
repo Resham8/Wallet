@@ -14,7 +14,7 @@ export default function WalletCard({ walletNumber,cryptoSymbol, publicKey, priva
   const [copiedKey, setCopiedKey] = useState("");
 
 //   const cryptoSymbol = "SOL";
-  const balance = "12.345";
+  const balance = "0.00";
 
   const copyToClipboard = (text:string, keyType: string) => {
     navigator.clipboard.writeText(text);

@@ -3,7 +3,6 @@ import { derivePath } from "ed25519-hd-key";
 import { Keypair } from "@solana/web3.js";
 import { HDNodeWallet } from "ethers";
 import { mnemonicToSeed } from "@scure/bip39";
-import { Buffer } from "buffer";
 
 interface SolanaWallet {
   publicKey: string;
@@ -18,7 +17,6 @@ interface EthWallet {
   path: string;
 }
 
-
 export async function GenerateSolanaKeyPair(
   mnemonic: string,
   index = 0
@@ -26,13 +24,14 @@ export async function GenerateSolanaKeyPair(
   const seed = await mnemonicToSeed(mnemonic);
   const path = `m/44'/501'/${index}'/0'`;
 
-  const derivedSeed = derivePath(path, Buffer.from(seed)).key;
+  const derivedSeed = derivePath(path, Buffer.from(seed).toString("hex")).key;
+
   const keypair = nacl.sign.keyPair.fromSeed(derivedSeed);
 
   return {
     publicKey: Keypair.fromSecretKey(keypair.secretKey).publicKey.toBase58(),
     privateKey: Buffer.from(keypair.secretKey).toString("hex"),
-    path
+    path,
   };
 }
 
@@ -50,6 +49,6 @@ export async function GenerateEthKeyPair(
     publicKey: wallet.publicKey,
     privateKey: wallet.privateKey,
     address: wallet.address,
-    path
+    path,
   };
 }
